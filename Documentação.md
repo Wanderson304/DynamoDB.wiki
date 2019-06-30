@@ -5,7 +5,7 @@ Leitura da Documentação <br>
 
 Controle de leitura:<br>
 [Parei aqui](https://docs.aws.amazon.com/pt_br/amazondynamodb/latest/developerguide/HowItWorks.API.html)
-Como funciona/ A API do DynamoDB/ OK
+Como funciona/ A API do DynamoDB - OK
 
 
 
