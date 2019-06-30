@@ -1,0 +1,1 @@
+O DynamoDB Streams é um recurso opcional que captura eventos de modificação de dados em tabelas do DynamoDB. Os dados sobre esses eventos aparecem no stream em tempo quase real e na ordem em que os eventos ocorreram.
